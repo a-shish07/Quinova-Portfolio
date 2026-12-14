@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Quinova’s services, projects, team, and client testimonials in a distinctive animated portfolio that helps prospective clients explore the company and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
