@@ -665,7 +665,7 @@ export default function App() {
             Let’s talk <Arrow diagonal />
           </a>
           <button
-            aria-label="Toggle navigation"
+            aria-label="Toggle navigation" 
             aria-expanded={menu}
             onClick={() => setMenu(!menu)}
             className={`${linkClass} px-3 text-sm md:hidden`}
